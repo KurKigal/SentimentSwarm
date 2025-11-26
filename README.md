@@ -1,9 +1,6 @@
 # SentimentSwarm: Çoklu-Ajan (Multi-Agent) Finansal Piyasa Analiz Sistemi
 
 SentimentSwarm, finansal piyasaları farklı açılardan analiz eden özelleşmiş yapay zeka ajanlarından oluşan işbirlikçi bir sistemdir. Haberler, teknik analiz, sosyal medya duyarlılığı ve makroekonomik verileri birleştirerek piyasa yönü hakkında tahminlerde bulunur ve bu tahminlerin belirsizlik seviyesini *Bayesyan ağlar* kullanarak ölçer.
-
-> **Not:** Projeyi çalıştırdıktan sonra dashboard ekran görüntüsünü buraya ekleyebilirsiniz.
-
 ---
 
 ## ⚠️ Önemli Uyarı: Demo Sürümü
@@ -52,15 +49,13 @@ Faiz oranları, enflasyon ve büyüme verilerini yorumlayarak ekonomik iklimi de
 ### 1. Depoyu klonlayın
 
 ```bash
-git clone https://github.com/kullaniciadi/sentimentswarm.git
-cd sentimentswarm
+git clone https://github.com/KurKigal/SentimentSwarm.git
+cd SentimentSwarm
 ```
 
 ### 2. Gerekli paketleri yükleyin
 
 ```bash
-pip install -r requirements.txt
-# Eğer requirements.txt yoksa:
 pip install pandas numpy dash plotly
 ```
 
